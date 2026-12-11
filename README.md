@@ -2,6 +2,8 @@
 
 A Claude skill that cuts a long reaction or commentary video into vertical shorts (1080x1920): equal 2:50 parts ("lazy") or a few story-driven shorts ("detailed storytelling"), always keeping the host's commentary.
 
+**New here? Follow the [Quick start](QUICKSTART.md): running in about 10 minutes.**
+
 ## Install in Claude (web or desktop app)
 
 1. Download **[reaction-shorts-cutter.skill](reaction-shorts-cutter.skill)** (click it, then the download button).
